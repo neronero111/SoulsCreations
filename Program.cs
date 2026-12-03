@@ -15,9 +15,11 @@ namespace SoulsCreations
 
             int playerHealth = 100, maxHealth = 100, gold = 10, enemyDamage = 1, posX = 2, posY = 2;
 
+            Console.ForegroundColor = ConsoleColor.Red;
             Console.WriteLine("#####");
             Console.WriteLine("#####");
             Console.WriteLine("#####");
+            Console.ResetColor();
 
             Console.SetCursorPosition(posX, posY);
             Console.ForegroundColor = ConsoleColor.Green;
@@ -41,7 +43,9 @@ namespace SoulsCreations
             if (key.Key == ConsoleKey.D)
             {
                 Console.SetCursorPosition(posX, posY);
+                Console.ForegroundColor = ConsoleColor.Red;
                 Console.Write("#");
+                Console.ResetColor();
                 posX += 1;
                 Console.SetCursorPosition(posX, posY);
                 Console.ForegroundColor = ConsoleColor.Green;
